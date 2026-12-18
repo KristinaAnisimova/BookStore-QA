@@ -1,0 +1,2 @@
+BookStore QA
+Search by title; filter by price; add books to cart.
